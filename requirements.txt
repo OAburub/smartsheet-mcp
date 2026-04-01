@@ -1,0 +1,2 @@
+smartsheet-python-sdk>=3.0.0
+mcp>=1.0.0

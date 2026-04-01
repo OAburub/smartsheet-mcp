@@ -1,0 +1,8 @@
+{
+  "name": "smartsheet",
+  "version": "1.0.0",
+  "description": "Token-efficient Smartsheet MCP — humanized responses, lean serialization, 80-90% token reduction over raw API pass-through. 39 tools for reading, writing, searching, and structuring Smartsheet data.",
+  "author": { "name": "User" },
+  "keywords": ["smartsheet", "project-management", "edurabia", "production-pipeline"],
+  "mcpServers": "./.mcp.json"
+}

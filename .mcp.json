@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "smartsheet": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["-m", "smartsheet_mcp"],
+      "cwd": "D:/claude/smartsheet-mcp",
+      "env": {
+        "SMARTSHEET_API_KEY": "<your-smartsheet-api-key>"
+      }
+    }
+  }
+}
